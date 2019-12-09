@@ -11,16 +11,16 @@ Unknown CMake command "check_symbol_exists".
 
 那就是cmake的编写出了错，一番查找之后发现要先include才能食用这个macro。如下：
 
-include(CMakeDependentOption)
-include(CheckCCompilerFlag)
-include(CheckStructHasMember)
-include(CheckFunctionExists)
-include(CheckIncludeFile)
-include(CheckIncludeFiles)
-include(CheckLibraryExists)
-include(CheckSymbolExists)
-include(CheckTypeSize)
-include(CheckCSourceCompiles)
-include(CheckStructHasMember)
-include(CheckCCompilerFlag)
+`include(CMakeDependentOption)`
+`include(CheckCCompilerFlag)`
+`include(CheckStructHasMember)`
+`include(CheckFunctionExists)`
+`include(CheckIncludeFile)`
+`include(CheckIncludeFiles)`
+`include(CheckLibraryExists)`
+`include(CheckSymbolExists)`
+`include(CheckTypeSize)`
+`include(CheckCSourceCompiles)`
+`include(CheckStructHasMember)`
+`include(CheckCCompilerFlag)`
 
